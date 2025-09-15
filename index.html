@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FlexMovies - Stream Your Favorite Movies & Shows</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+  <!-- CSS File -->
+  <link rel="stylesheet" href="styles.css">
+  <meta name="google-site-verification" content="JbMOFQ_RKS813yVONQOeU_QAAuSZigDAi4H9GBhsQrg" />
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <nav class="nav">
+      <div class="logo">FlexMovies</div>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+      </ul>
+      <div class="search-profile">
+        <input type="text" class="search-box" placeholder="Search movies & shows...">
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <!-- 🎞️ 3D Background Carousel -->
+    <div class="background-carousel">
+      <img src="images/poster1.jpg" alt="Movie 1">
+      <img src="images/poster2.jpg" alt="Movie 2">
+      <img src="images/poster3.jpg" alt="Movie 3">
+      <img src="images/poster4.jpg" alt="Movie 4">
+      <img src="images/poster5.jpg" alt="Movie 5">
+    </div>
+
+    <!-- Hero Content -->
+    <div class="hero-content">
+      <h1>Welcome to <span>FlexMovies</span></h1>
+      <p>Download Hundreds Of Movies and Series <br> Anywhere, Anytime!</p>
+      <button class="btn">Browse Catalog</button>
+    </div>
+  </section>
+
+  <!-- Main Content -->
+  <main class="container">
+    <!-- Trending Movies -->
+    <section class="section">
+      <h2>Trending Now</h2>
+      <div class="movie-grid" id="trending-grid">
+        <!-- Movies will be populated by JavaScript -->
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features">
+      <h2>Why Choose FlexMovies?</h2>
+      <div class="features-grid">
+        <div class="feature-item">
+          <div class="feature-icon">📱</div>
+          <h3>Watch Anywhere</h3>
+          <p>Stream on your phone, tablet, laptop, or TV</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">⬇️</div>
+          <h3>Download & Watch Offline</h3>
+          <p>Download your favorites and watch without internet</p>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">🎬</div>
+          <h3>Original Content</h3>
+          <p>Exclusive movies and shows you won't find anywhere else</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>Movies</h3>
+        <a href="#">Latest Movies</a>
+        <a href="#">Popular Movies</a>
+        <a href="#">Action Movies</a>
+        <a href="#">Comedy Movies</a>
+      </div>
+      <div class="footer-section">
+        <h3>TV Shows</h3>
+        <a href="#">Latest Shows</a>
+        <a href="#">Popular Shows</a>
+        <a href="#">Drama Series</a>
+        <a href="#">Comedy Series</a>
+      </div>
+      <div class="footer-section">
+        <h3>Support</h3>
+        <a href="#">Contact Us</a>
+      </div>
+      <div class="footer-section">
+        <h3>Company</h3>
+        <a href="#">About Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 FlexMovies. All rights reserved. Stream responsibly.</p>
+    </div>
+  </footer>
+
+  <!-- JS -->
+  <script src="script.js"></script>
+</body>
+</html>
